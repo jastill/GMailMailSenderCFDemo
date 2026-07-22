@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "email": {
+      "transport": "http",
+      "url": "https://your-app.cfapps.io/mcp"
+    }
+  }
+}
