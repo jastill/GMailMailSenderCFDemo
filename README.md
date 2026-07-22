@@ -1,5 +1,7 @@
 # MCP Email Server (HTTP Streaming)
 
+This is a test service. To ensure security, enable authentication.
+
 An HTTP streaming MCP (Model Context Protocol) server for sending emails via Gmail. Deployable to Cloud Foundry or any Node.js hosting platform.
 
 ## Features
